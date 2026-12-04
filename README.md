@@ -18,33 +18,6 @@ configuração internos do aplicativo para este repositório público.
 Todos os caminhos internos são relativos, inclusive o CSS. O site funciona
 na raiz de um domínio ou no subdiretório de um projeto GitHub Pages.
 
-## Publicar no GitHub Pages
-
-1. Crie o repositório público `apphermes-public`.
-2. Copie **o conteúdo desta pasta**, incluindo `.nojekyll` e `assets/`,
-   para a raiz do novo repositório. Não copie o restante do monorepo.
-3. Envie os arquivos para a branch `main`.
-4. Em **Settings → Pages**, selecione **Deploy from a branch**, branch
-   `main` e pasta **/(root)**.
-5. Aguarde a publicação e ative **Enforce HTTPS**, se disponível.
-6. Abra as três URLs em janela anônima e em um celular. Nenhuma deve exigir
-   autenticação, acesso ao repositório ou instalação do aplicativo.
-
-Para um repositório de projeto, use a base
-`https://<proprietario>.github.io/apphermes-public/`:
-
-| Campo nas lojas | URL |
-| --- | --- |
-| Política de Privacidade | `<base>` |
-| Exclusão de conta | `<base>account-deletion.html` |
-| Exclusão de dados | `<base>data-deletion.html` |
-
-Use as URLs HTTPS **publicadas**, não links do GitHub para código-fonte,
-`raw.githubusercontent.com`, endereços de preview ou estes exemplos com
-`<base>`. Atualize os campos correspondentes no Google Play Console e a
-política de privacidade no App Store Connect. Faça a declaração Data safety
-corresponder ao tratamento real do aplicativo e de seus SDKs.
-
 ## Atendimento: compromisso operacional obrigatório
 
 - Responsável: **Nautilus Tech & Logistics**; aplicativo: **App Hermes**.
@@ -80,18 +53,6 @@ ser revisado quando práticas, fornecedores ou obrigações mudarem.
 - A equipe consegue executar o prazo e a anonimização descritos.
 - O fluxo dentro do app e a política nele exibida estão alinhados às páginas.
 - Nenhum segredo, dado de cliente ou arquivo interno está no repositório público.
-
-## Contratos de aceitação
-
-- `FR-STOREWEB-001` / `TC-STOREWEB-001`: três documentos HTML públicos e
-  identificados, com navegação relativa e CSS local.
-- `FR-STOREWEB-002` / `TC-STOREWEB-002`: conta e dados têm pedidos por e-mail
-  distintos, endereço visível, instruções, prazo e retenção; sem login, senha
-  ou falso formulário de envio.
-- `NFR-STOREWEB-001` / `TC-STOREWEB-003`: leitura em 320 px e desktop sem
-  transbordamento horizontal, navegação por teclado, idioma e títulos definidos.
-- A comprovação de publicação pública e recebimento do e-mail é feita
-  **depois** da publicação; testes locais não comprovam esses dois pontos.
 
 ## Referências
 
